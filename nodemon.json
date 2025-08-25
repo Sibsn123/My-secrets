@@ -1,0 +1,4 @@
+{
+  "exec": "start chrome http://localhost:3000",
+  "watch": ["solution.js"]
+}
